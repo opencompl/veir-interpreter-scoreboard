@@ -18,7 +18,7 @@ agrees trivially (⚪): llubi's own tests check the values in between, which
 
 ## Since the previous run
 
-Compared with the [previous run](https://github.com/opencompl/veir-interpreter-scoreboard/blob/862348e8c8caf886d5122f4ddc5282dfb9c10ea3/SCOREBOARD.md) (`862348e8c8ca`, VeIR `bb3d314170d0`).
+Compared with the [previous run](https://github.com/opencompl/veir-interpreter-scoreboard/blob/5dc09772c9a5219cd02ca62cf79173dac6ac0a48/SCOREBOARD.md) (`5dc09772c9a5`, VeIR `c9ec66ad88af`).
 
 Nothing changed.
 
@@ -222,7 +222,7 @@ or what the verifier or parser says. The collapsed table below lists all of them
 
 | Component | Version | SHA-256 |
 | -- | -- | -- |
-| veir-interpret | [`c9ec66ad88af`](https://github.com/opencompl/veir/commit/c9ec66ad88aff093448a754ad72e1c4c29d46863) | `0c8e6260faa9dbe00ba911cf560eb00fc732b08bba7bcabbc36165b63fdd733f` |
+| veir-interpret | [`6af0debb6824`](https://github.com/opencompl/veir/commit/6af0debb68242ca4ac87d4067a43e52518dc3d73) | `aeddc347930d66c43b9f9962abc5066909a06eb6aa1ea8987fd0139bf8e3b8f4` |
 | alive-exec | version v21.0-118-gd1533abb-dirty | `f7498df7a22508f22fd2de3f81e08ed5a3214c8e9e8e4555fad8db050a6b83d1` |
 | llubi | LLVM version 23.1.0-rc1 | `1acd08617c94e77035ea3dbd8e3ad270ae1f73bafcabef884e981cffb834fce2` |
 | mlir-translate | LLVM version 23.1.0-rc1 | `34403b40057d9708b425463f45d84a2c239dc15264da6c1e63ce1973ff975bb8` |
